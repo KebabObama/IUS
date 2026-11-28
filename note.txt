@@ -1,0 +1,29 @@
+Jeden Programmer
+Zavolá main 
+vytvoří module
+
+Jeden Programmer
+Zavolá main 
+vytvoří ticket
+
+Jeden programmer
+zavolá main
+vybere ze všech ticketů ten správný
+přidá bug
+zavolat main
+přidat si vybere ze všech modulů ty správné a přidá si je
+zavolá main 
+přidá notifikaci
+notify_on_email()
+
+Jeden programmer
+vytvoří patch
+vybere všechny tickety ke kterým patří
+set_state("in_progress")
+
+Jeden Programmer
+vybere ticket
+set_state("completed")
+set_production_time()
+vybere všechny tickety ke kterým patří
+set_state("completed")

@@ -16,9 +16,6 @@
         <mxCell id="backlog" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;" value="created" vertex="1">
           <mxGeometry height="60" width="140" x="180" y="280" as="geometry" />
         </mxCell>
-        <mxCell id="testing" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;" value="testing" vertex="1">
-          <mxGeometry height="60" width="140" x="260" y="480" as="geometry" />
-        </mxCell>
         <mxCell id="completed" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;" value="completed" vertex="1">
           <mxGeometry height="60" width="140" x="570" y="480" as="geometry" />
         </mxCell>
@@ -39,7 +36,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="rejected" parent="1" style="rounded=1;arcSize=30;whiteSpace=wrap;html=1;" value="rejected" vertex="1">
-          <mxGeometry height="60" width="140" x="330" y="640" as="geometry" />
+          <mxGeometry height="60" width="140" x="180" y="620" as="geometry" />
         </mxCell>
         <mxCell id="mUXAGjHTsLzykglh7Z_U-3" edge="1" parent="1" source="reopened" style="edgeStyle=orthogonalEdgeStyle;html=1;" target="cancelled">
           <mxGeometry relative="1" x="0.5612" as="geometry">
@@ -60,43 +57,39 @@
         <mxCell id="e_create" edge="1" parent="1" source="initial" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="backlog" value="create_patch()">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="e_submit" edge="1" parent="1" source="backlog" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;entryX=0;entryY=0.5;" target="testing" value="submit for approval">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="e_approve" edge="1" parent="1" source="backlog" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="completed" value="approve patch">
+          <mxGeometry relative="1" x="0.98" as="geometry">
             <Array as="points">
-              <mxPoint x="240" y="510" />
+              <mxPoint x="650" y="310" />
             </Array>
-            <mxPoint x="640" y="310" as="sourcePoint" />
+            <mxPoint x="400" y="510" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e_approve" edge="1" parent="1" source="testing" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="completed" value="approve patch">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="e_reject" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="rejected" value="reject patch">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="e_reject" edge="1" parent="1" source="backlog" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="rejected" value="reject patch">
+          <mxGeometry relative="1" x="0.7368" as="geometry">
             <Array as="points">
-              <mxPoint x="370" y="600" />
-              <mxPoint x="370" y="600" />
+              <mxPoint x="250" y="480" />
+              <mxPoint x="250" y="480" />
             </Array>
             <mxPoint x="370" y="540" as="sourcePoint" />
             <mxPoint x="370" y="670" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e_reopen_rejected" edge="1" parent="1" source="rejected" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="reopened" value="reopen">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry relative="1" x="-0.4" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="395" y="710" />
-              <mxPoint x="395" y="710" />
+              <mxPoint x="250" y="800" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="e_retake" edge="1" parent="1" source="reopened" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="testing" value="submit for approval">
-          <mxGeometry relative="1" x="-0.1613" as="geometry">
+        <mxCell id="e_retake" edge="1" parent="1" source="reopened" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="completed" value="submit for approval">
+          <mxGeometry relative="1" x="-0.2093" as="geometry">
             <mxPoint as="offset" />
             <Array as="points">
-              <mxPoint x="280" y="800" />
+              <mxPoint x="400" y="510" />
             </Array>
-            <mxPoint x="390" y="540" as="targetPoint" />
+            <mxPoint x="280" y="540" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="e_cancel_backlog" edge="1" parent="1" source="backlog" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;exitX=0.5;exitY=0;entryX=0;entryY=0.5;" target="cancelled" value="cancel">
@@ -104,24 +97,15 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="e_cancel_testing" edge="1" parent="1" source="testing" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="cancelled" value="cancel">
-          <mxGeometry relative="1" x="-0.5" as="geometry">
-            <mxPoint as="offset" />
-            <Array as="points">
-              <mxPoint x="390" y="410" />
-              <mxPoint x="390" y="410" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
         <mxCell id="e_final" edge="1" parent="1" source="cancelled" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;exitX=0.5;exitY=0;entryX=0.5;entryY=1;" target="final" value="">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="mUXAGjHTsLzykglh7Z_U-5" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
-          <mxGeometry height="30" width="30" x="625" y="410" as="geometry" />
+          <mxGeometry height="30" width="30" x="625" y="600" as="geometry" />
         </mxCell>
-        <mxCell id="mUXAGjHTsLzykglh7Z_U-6" edge="1" parent="1" source="completed" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;entryX=0.5;entryY=1;" target="mUXAGjHTsLzykglh7Z_U-5" value="">
+        <mxCell id="mUXAGjHTsLzykglh7Z_U-6" edge="1" parent="1" source="completed" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=open;endFill=0;" target="mUXAGjHTsLzykglh7Z_U-5" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="640" y="480" as="sourcePoint" />
+            <mxPoint x="640" y="630" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="mUXAGjHTsLzykglh7Z_U-7" connectable="0" parent="mUXAGjHTsLzykglh7Z_U-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="set_production_date()" vertex="1">
