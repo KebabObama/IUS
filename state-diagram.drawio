@@ -124,6 +124,11 @@
             <mxPoint x="640" y="480" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="mUXAGjHTsLzykglh7Z_U-7" connectable="0" parent="mUXAGjHTsLzykglh7Z_U-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="set_production_date()" vertex="1">
+          <mxGeometry relative="1" x="0.25" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
