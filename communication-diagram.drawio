@@ -1,0 +1,156 @@
+<mxfile host="65bd71144e">
+    <diagram id="c220" name="3 Komunikacny diagram">
+        <mxGraphModel dx="1198" dy="1031" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="c183" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;labelBackgroundColor=#ffffff;" value="User" vertex="1">
+                    <mxGeometry height="60" width="30" x="585" y="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="c184" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fontStyle=1;labelBackgroundColor=#ffffff;" value="Programmer" vertex="1">
+                    <mxGeometry height="60" width="30" x="585" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="c185" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="MAIN" vertex="1">
+                    <mxGeometry height="60" width="170" x="515" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="c186" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Module:1" vertex="1">
+                    <mxGeometry height="60" width="170" x="1025" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="c187" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Ticket:1" vertex="1">
+                    <mxGeometry height="60" width="170" x="515" y="770" as="geometry"/>
+                </mxCell>
+                <mxCell id="c188" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontColor=#000000;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Bug:1" vertex="1">
+                    <mxGeometry height="60" width="170" x="515" y="1010" as="geometry"/>
+                </mxCell>
+                <mxCell id="c189" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fontSize=12;fontColor=#000000;fillColor=#fff2cc;strokeColor=#d6b656;" value="Patch:1" vertex="1">
+                    <mxGeometry height="60" width="170" x="1025" y="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="c190" edge="1" parent="1" source="c184" style="endArrow=none;html=1;rounded=0;" target="c185" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c191" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="578" y="430" as="sourcePoint"/>
+                        <mxPoint x="578" y="350" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c192" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="1: create_module(name)&lt;br&gt;2: create_ticket(name)&lt;br&gt;3: select_ticket()&lt;br&gt;3.2: select_modules()&lt;br&gt;3.4: create_notification()" vertex="1">
+                    <mxGeometry height="81" width="182" x="386" y="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="c193" edge="1" parent="1" source="c185" style="endArrow=none;html=1;rounded=0;" target="c183" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c194" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="578" y="200" as="sourcePoint"/>
+                        <mxPoint x="578" y="120" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c195" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="3.5: notify_on_email()" vertex="1">
+                    <mxGeometry height="21" width="155" x="413" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="c196" edge="1" parent="1" source="c185" style="endArrow=none;html=1;rounded=0;" target="c186" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c197" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="821" y="289" as="sourcePoint"/>
+                        <mxPoint x="899" y="308" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c198" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="1.1: «create»&lt;br&gt;1.2: set_name(name)" vertex="1">
+                    <mxGeometry height="36" width="135" x="795" y="253" as="geometry"/>
+                </mxCell>
+                <mxCell id="c199" edge="1" parent="1" source="c184" style="endArrow=none;html=1;rounded=0;" target="c186" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c200" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="811" y="439" as="sourcePoint"/>
+                        <mxPoint x="888" y="418" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c201" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="3.3: *[for each module]: assign_module()" vertex="1">
+                    <mxGeometry height="21" width="274" x="710" y="398" as="geometry"/>
+                </mxCell>
+                <mxCell id="c202" edge="1" parent="1" source="c184" style="endArrow=none;html=1;rounded=0;" target="c189" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c203" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="823" y="567" as="sourcePoint"/>
+                        <mxPoint x="900" y="591" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c204" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="5: change_state(&#39;completed&#39;)&lt;br&gt;5.1: set_production_time(Time)" vertex="1">
+                    <mxGeometry height="36" width="234" x="747" y="533" as="geometry"/>
+                </mxCell>
+                <mxCell id="c205" edge="1" parent="1" source="c184" style="endArrow=none;html=1;rounded=0;" target="c187" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c206" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="578" y="620" as="sourcePoint"/>
+                        <mxPoint x="578" y="700" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c207" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="3.1: create_bug(description)&lt;br&gt;4: create_patch()" vertex="1">
+                    <mxGeometry height="36" width="195" x="373" y="642" as="geometry"/>
+                </mxCell>
+                <mxCell id="c208" edge="1" parent="1" source="c187" style="endArrow=none;html=1;rounded=0;" target="c188" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c209" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="578" y="880" as="sourcePoint"/>
+                        <mxPoint x="578" y="960" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c210" parent="1" style="text;html=1;align=right;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="3.1.1: «create»" vertex="1">
+                    <mxGeometry height="21" width="109" x="459" y="910" as="geometry"/>
+                </mxCell>
+                <mxCell id="c211" edge="1" parent="1" source="c187" style="endArrow=none;html=1;rounded=0;" target="c189" value="">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="c212" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="811" y="728" as="sourcePoint"/>
+                        <mxPoint x="889" y="709" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c213" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="4.1: «create» [state = &#39;created&#39;]" vertex="1">
+                    <mxGeometry height="21" width="228" x="734" y="688" as="geometry"/>
+                </mxCell>
+                <mxCell id="c214" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="899" y="752" as="sourcePoint"/>
+                        <mxPoint x="821" y="771" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c215" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="4.2: *[for each ticket]: set_state(&#39;in_progress&#39;)&lt;br&gt;5.2: *[for each ticket]: set_state(&#39;completed&#39;)" vertex="1">
+                    <mxGeometry height="36" width="333" x="696" y="771" as="geometry"/>
+                </mxCell>
+                <mxCell id="c216" edge="1" parent="1" source="c185" style="endArrow=none;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0;exitY=0.5;entryX=0;entryY=0.5;" target="c187" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="250" y="260"/>
+                            <mxPoint x="250" y="800"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c217" edge="1" parent="1" style="endArrow=classic;endFill=1;html=1;strokeWidth=1.5;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="268" y="490" as="sourcePoint"/>
+                        <mxPoint x="268" y="570" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="c218" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=11;whiteSpace=nowrap;" value="2.1: «create»&lt;br&gt;2.2: set_name(name)" vertex="1">
+                    <mxGeometry height="36" width="135" x="280" y="512" as="geometry"/>
+                </mxCell>
+                <mxCell id="c219" parent="1" style="shape=note;whiteSpace=wrap;html=1;size=14;fillColor=#ffffcc;strokeColor=#b3b3b3;fontSize=11;fontColor=#000000;" value="&lt;b&gt;Conditions:&lt;/b&gt;&lt;br&gt;Ticket.state == &#39;completed&#39;&lt;br&gt;Patch.state == &#39;completed&#39;&lt;br&gt;Patch.production_start != NULL" vertex="1">
+                    <mxGeometry height="80" width="230" x="1150" y="960" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
